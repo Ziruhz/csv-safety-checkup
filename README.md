@@ -25,7 +25,7 @@ python -m csv_safety_checkup review.csv --json --output report.json
 
 The output must be a new file. Existing files, including the input, are never overwritten.
 
-For semicolon-separated files, add `--delimiter ";"`; use `--delimiter "\\t"` for tabs. Comma is the default. Pipe is also supported.
+For semicolon-separated files, add `--delimiter ";"`; use `--delimiter "\t"` for tabs. Comma is the default. Pipe is also supported.
 
 ## What it checks
 
@@ -64,7 +64,7 @@ Reports have `schema_version: 1`. This is an experimental API; review release no
 python -m unittest discover -s . -v
 ```
 
-Tests cover synthetic valid and malformed inputs, privacy-conscious reporting, and output overwrite prevention. The initial suite was run locally on Windows with Python 3.14. Other supported Python versions and operating systems still need independent verification.
+Tests cover synthetic valid and malformed inputs, privacy-conscious reporting, and output overwrite prevention. The initial suite passed locally and in GitHub Actions on Windows and Linux with Python 3.10 and 3.14. See the Actions tab for results on later commits.
 
 ## Contribute
 
@@ -78,3 +78,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Helpful next work: compatibility fixture
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Project documents
+
+- [Release notes](CHANGELOG.md)
+- [Roadmap and feedback](ROADMAP.md)
+- [Security and privacy](SECURITY.md)
